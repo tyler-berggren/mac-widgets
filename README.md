@@ -27,7 +27,7 @@ Then reload Hammerspoon.
 
 ## How it stays current
 
-Each widget is a git submodule with its own repo; make changes there. A GitHub Action checks hourly and commits any new versions here. To update right away, run the "Update widgets" workflow from the Actions tab.
+Each widget is a git submodule with its own repo; make changes there. After shipping a widget, its version here is updated by hand in the same sitting.
 
 ## License
 
