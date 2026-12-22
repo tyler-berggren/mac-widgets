@@ -1,0 +1,8 @@
+[submodule "dictate-around"]
+	path = dictate-around
+	url = https://github.com/tyler-berggren/dictate-around.git
+	branch = main
+[submodule "safari-gmail-id-hotkey"]
+	path = safari-gmail-id-hotkey
+	url = https://github.com/tyler-berggren/safari-gmail-id-hotkey.git
+	branch = main
