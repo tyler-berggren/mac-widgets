@@ -3,7 +3,7 @@
 set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")"
 git submodule update --init
-[ $# -gt 0 ] || set -- dictate-around safari-gmail-id-hotkey
+[ $# -gt 0 ] || set -- dictate-around gmail-id-hotkey
 for widget in "$@"; do
   echo "== $widget"
   "./$widget/install.sh"

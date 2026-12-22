@@ -2,7 +2,7 @@
 	path = dictate-around
 	url = https://github.com/tyler-berggren/dictate-around.git
 	branch = main
-[submodule "safari-gmail-id-hotkey"]
-	path = safari-gmail-id-hotkey
-	url = https://github.com/tyler-berggren/safari-gmail-id-hotkey.git
+[submodule "gmail-id-hotkey"]
+	path = gmail-id-hotkey
+	url = https://github.com/tyler-berggren/gmail-id-hotkey.git
 	branch = main

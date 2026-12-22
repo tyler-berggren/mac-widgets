@@ -5,7 +5,7 @@ Small Mac utilities built on [Hammerspoon](https://www.hammerspoon.org).
 | Widget | What it does |
 | --- | --- |
 | [dictate-around](https://github.com/tyler-berggren/dictate-around) | Dictate into one text field while you click around elsewhere. |
-| [safari-gmail-id-hotkey](https://github.com/tyler-berggren/safari-gmail-id-hotkey) | Copy a Gmail thread reference from Safari to paste to an AI agent. |
+| [gmail-id-hotkey](https://github.com/tyler-berggren/gmail-id-hotkey) | Copy a Gmail thread reference from Safari or Chrome to paste to an AI agent. |
 
 ## Install
 
