@@ -6,6 +6,7 @@ Small Mac utilities built on [Hammerspoon](https://www.hammerspoon.org).
 | --- | --- |
 | [dictate-around](https://github.com/tyler-berggren/dictate-around) | Dictate into one text field while you click around elsewhere. |
 | [gmail-id-hotkey](https://github.com/tyler-berggren/gmail-id-hotkey) | Copy a Gmail thread reference from Safari or Chrome to paste to an AI agent. |
+| [lidsleep](https://github.com/tyler-berggren/lidsleep) | Choose whether closing your MacBook's lid puts it to sleep, from the terminal or the menu bar. |
 
 ## Install
 

@@ -6,3 +6,7 @@
 	path = gmail-id-hotkey
 	url = https://github.com/tyler-berggren/gmail-id-hotkey.git
 	branch = main
+[submodule "lidsleep"]
+	path = lidsleep
+	url = https://github.com/tyler-berggren/lidsleep.git
+	branch = main
